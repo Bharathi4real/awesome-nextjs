@@ -18,6 +18,7 @@ Popular UI component libraries with pre-built, customizable components.
 - [Canvas UI](https://canvasui.dev/) - An open source library of tasteful html-in-canvas & WebGL components.
 - [Cult UI](https://www.cult-ui.com/) - Typed, Tailwind-styled shadcn-compatible components.
 - [c15t](https://c15t.com/) - Cookie consent and privacy compliance framework.
+- [TrustConsent](https://docs.trustcomponent.com/consent/) - Hosted cookie banner and consent records. Install the script in the root HTML document before tags that depend on consent.
 - [CuiCui](https://cuicui.day/) – Experimental creative UI elements.
 - [Cursify](https://cursify.vercel.app/) - Cursor components built with React, Tailwind, and Framer Motion.
 - [DevUI](https://www.devui.in/) – Accessible UI components.
