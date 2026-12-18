@@ -111,6 +111,7 @@ Popular UI component libraries with pre-built, customizable components.
 - [OKLCH Converter](https://oklch.com/)
 - [PostSpark](https://postspark.app/screenshot)
 - [ShadCN Form Builder](https://www.shadcn-form.com/playground)
+- [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) - Zero-dependency Next.js, React JSX, and Tailwind CSS click-to-load video facade generator with Core Web Vitals (LCP, CLS, INP) payload comparisons and WCAG 2.2 AA focus targets.
 - [Swapy](https://swapy.tahazsh.com/)
 - [Tailwind CSS Animations](https://tailwindcss-animations.vercel.app)
 - [ThemeCN](https://themecn.dev/)
