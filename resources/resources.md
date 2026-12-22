@@ -216,6 +216,7 @@ Popular UI component libraries with pre-built, customizable components.
 ## File Converters
 
 - [CurlShot](https://curlshot.com/) - Screenshot API: turn a URL, HTML or Markdown into a PNG, JPEG, WebP or PDF with one request, e.g. Open Graph images for Next.js metadata.
+- [SpokesX Video Transcript & SRT/WebVTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) - Client-side SubRip (.srt) and HTML5 WebVTT (.vtt) subtitle converter with millisecond timestamp shifting, semantic HTML5 transcript extraction, and WCAG 2.2 audio-description pause checks for React and Next.js video players.
 - [Vert](https://vert.sh/) - Convert images, audio, and documents.
 
 ---
